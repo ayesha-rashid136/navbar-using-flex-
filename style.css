@@ -1,0 +1,67 @@
+body{
+    margin:0 ;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(179, 166, 166);
+}
+ul{
+    height: 100px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    position: relative;
+    top: -35px;
+    
+}
+nav{
+    background-color: rgb(70, 67, 67);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 60px;
+    box-shadow: 0px 4px 8px rgb(41, 150, 150);
+}
+button{
+    position: absolute;
+    background-color: rgb(31, 156, 156);
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 25px;
+    right: 100px;
+    top: -15px;
+}
+h1{
+    position: relative;
+    left: 40px;
+    top: 10px;
+}
+#item{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+    top: 20px;
+    right: 400px;
+}
+#btn{
+    position: absolute;
+    right:520px ;
+    top: -10px;
+}
+#logo{
+    position:relative ;
+    left: 700px;
+    top: -30px;
+}
+#hero{
+display: flex;
+justify-content: center;
+gap: 30px;
+position: relative;
+right: -330px;
+}
+#btntwo{
+    position: absolute;
+    right:400px; 
+}
